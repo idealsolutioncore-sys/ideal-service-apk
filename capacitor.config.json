@@ -5,5 +5,8 @@
   "server": {
     "url": "http://192.168.220.37:5000",
     "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
   }
 }
