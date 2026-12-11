@@ -3,7 +3,7 @@
   "appName": "IDEAL SERVICE",
   "webDir": "www",
   "server": {
-    "url": "http://192.168.220.37:5000",
+    "url": "",
     "cleartext": true
   },
   "android": {
