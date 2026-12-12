@@ -1,1 +1,12 @@
-{"appId":"com.idealsolution.idealrc","appName":"IDEAL RC","webDir":"www","server":{"url":"https://3d5ae8859be8ff.lhr.life","cleartext":true},"android":{"allowMixedContent":true}}
+﻿{
+    "appId":  "com.idealsolution.idealrc",
+    "appName":  "IDEAL RC",
+    "webDir":  "www",
+    "server":  {
+                   "url":  "https://3d5ae8859be8ff.lhr.life",
+                   "cleartext":  true
+               },
+    "android":  {
+                    "allowMixedContent":  true
+                }
+}
