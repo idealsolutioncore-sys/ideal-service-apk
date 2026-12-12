@@ -1,6 +1,6 @@
 ﻿{
-  "appId": "com.idealsolution.idealservice",
-  "appName": "IDEAL SERVICE",
+  "appId": "com.idealsolution.idealrc",
+  "appName": "IDEAL RC",
   "webDir": "www",
   "server": {
     "url": "",
