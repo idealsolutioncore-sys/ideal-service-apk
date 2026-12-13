@@ -1,0 +1,13 @@
+{
+    "appId":  "com.idealsolution.idealservice",
+    "appName":  "IDEAL SERVICE",
+    "webDir":  "www",
+    "server":  {
+                   "url":  "",
+                   "cleartext":  true
+               },
+    "android":  {
+                    "allowMixedContent":  true
+                }
+}
+
